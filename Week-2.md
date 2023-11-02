@@ -29,3 +29,17 @@ I enjoy the simplicity of this visualization and the multiple options you have. 
 ### Visual guide to EuroVision
 <a href='https://www.reuters.com/graphics/MUSIC-EUROVISION/dwpkdykkzvm/'>![image](https://github.com/spacejump3/tech-track-23-24/assets/112871518/31a98f2b-90e6-4acc-bb18-fc29a98daea9)</a>
 I like how creative this one is. Interactivity wise it's quite simple but still very effective.
+
+## Final concept idea
+So, after some thought I decided I want to work on the Wise Old Man API. If you forgot, it's the API which shows a LOT of information about Oldschool Runescape players. On the image below you can see how I fetched the API and used my account. I have circled the properties I want to use in my visualization
+
+![image](https://github.com/spacejump3/tech-track-23-24/assets/112871518/72a426a9-ad98-4580-9e42-b264b74124b7)
+
+So in simple language: I want to make a visualization showing a username, account type and levels (how much experience points an account has per skill). 
+
+### The idea
+To create this visualization, I want to use the sortable bar chart from D3. I will make a bar for every skill in the game (there are 23 skills!). The y axis goes from 0 to 99 (99 is the max level a skill can be). So the idea is that you have a search bar. You can search any username and it will create a bar chart that corresponds to that players account. I would also like to add tooltips which can show extra information about a specific skill (like the exact exp and rank). I would also love to add filtering options so that you won't always have to see all 23 skills at once. So I could divide the filtering options between four options: all skills, combat, utility and gathering.
+
+![Untitled](https://github.com/spacejump3/tech-track-23-24/assets/112871518/dd3971a0-ed15-45a8-961a-071f0a5a305c)
+
+I have a bunch more idea's like giving each bar a different color depending on how close you are to the next level, and adding different icons if you have reached level 99 in certain skills. But those features will have to wait. It's important to me that I can get the core design working first. After that I can add a bunch of stuff to make it more complete.
