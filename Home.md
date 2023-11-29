@@ -1,1 +1,1 @@
-Welcome to the tech-track-23-24 wiki!
+Welcome to my tech track wiki! Here you can find information of everything I've done in this project. I've had struggles at the beginning and middle, but I feel like I've finally made something I'm happy with in the end. Have fun reading my journey of creating a data visualization using Svelte and D3
