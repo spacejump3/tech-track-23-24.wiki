@@ -1,10 +1,14 @@
 # JS excercises and SVG
 
-## Tuesday exercises
+## Excercises
 
-## Thursday exercises
+1. https://codepen.io/Stephan321/pen/qBgMKeN?editors=0011
 
-## Friday excercises
+2. https://codepen.io/Stephan321/pen/bGzxKXj?editors=1111
+
+3. https://codepen.io/Stephan321/pen/yLZxEmr?editors=0010
+
+## SVG excercise
 
 https://codepen.io/Stephan321/pen/BaMBYEo
 
